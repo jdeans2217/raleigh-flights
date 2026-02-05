@@ -1,0 +1,22 @@
+{
+  "name": "raleigh-flights",
+  "version": "1.0.0",
+  "description": "CLI tool for tracking aircraft near Raleigh, NC using adsb.lol",
+  "main": "bin/raleigh-flights.js",
+  "bin": {
+    "raleigh-flights": "./bin/raleigh-flights.js"
+  },
+  "scripts": {
+    "start": "node bin/raleigh-flights.js",
+    "test": "node bin/raleigh-flights.js"
+  },
+  "keywords": ["aircraft", "tracking", "adsb", "raleigh", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "axios": "^1.6.5",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3"
+  }
+}
